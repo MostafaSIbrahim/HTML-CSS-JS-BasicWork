@@ -1,0 +1,17 @@
+.mypage{
+    font-family: 'gill sans', 'gill sans mt';
+}
+a[href]{
+    color: brown;
+}
+.mybutton{
+    font-family: 'gill sans', 'gill sans mt';
+}
+a:hover{
+    background: brown;
+    color: white;
+}
+.mybutton:active{
+    background-color: cornflowerblue;
+    transform: scale(0.9);
+}
